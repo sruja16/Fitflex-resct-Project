@@ -1,8 +1,14 @@
 {
-    "register":[
-        {
-
-        }
-
-    ]
+  "register": [
+    {
+      "username": "srujan",
+      "email": "srujansrujan0343@gmail.com",
+      "password": "123",
+      "phNum": "09741135816",
+      "age": "18",
+      "gender": "male",
+      "id": "eNGf2Ebvw7o"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

@@ -17,6 +17,7 @@ const Login = () => {
     let user=res.data.find((item)=> item.email===email && item.password===password)
 
     if(user){
+      localStorage.setItem("user", JSON.stringify(user))
       toast.success('Login Successfull')
       setTimeout(()=>{
         navigate('/')
